@@ -13,6 +13,8 @@ https://immaulik.github.io/VocalVista-Web/
 
 There is no build step: edit the HTML and push to `main`.
 
+- The app opens the pages with `?app` at the end of the address. That hides the top menu and
+  the footer, because the app has its own title bar.
 - Change the date in the privacy policy or the terms whenever their text changes.
 - **The policy describes the app without Firebase and without purchases.** Add Firebase
   (Analytics, Crashlytics, Remote Config) or Google Play purchases to it before a version
